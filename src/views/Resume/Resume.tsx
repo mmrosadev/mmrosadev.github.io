@@ -38,6 +38,17 @@ export function Resume() {
             { text: t('professionalSummaryContent'), style: 'contentSection' },
             { text: t('professionalExperience'), style: 'section' },
             {
+                text: t('professionalExperience6Title'),
+                style: 'ulTitle',
+            },
+            {
+                ul: [
+                    { text: t('pe6Activity1'), style: 'ul' },
+                    { text: t('pe6Activity2'), style: 'ul' },
+                    { text: t('pe6Activity3'), style: 'ul' },
+                ]
+            },
+            {
                 text: t('professionalExperience5Title'),
                 style: 'ulTitle',
             },
@@ -189,6 +200,14 @@ export function Resume() {
                 </Section>
                 <Section>
                     <TitleSection>{t('professionalExperience')}</TitleSection>
+                    <ContentSection>
+                        <SubTitleSection>{t('professionalExperience6Title')}</SubTitleSection>
+                        <UL>
+                            <LI>{t('pe6Activity1')}</LI>
+                            <LI>{t('pe6Activity2')}</LI>
+                            <LI>{t('pe6Activity3')}</LI>
+                        </UL>
+                    </ContentSection>
                     <ContentSection>
                         <SubTitleSection>{t('professionalExperience5Title')}</SubTitleSection>
                         <UL>
